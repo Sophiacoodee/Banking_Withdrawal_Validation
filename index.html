@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Withdrawal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <form>
+        <h1>Banking Withdrawal</h1>
+        <label for="balance">Balance</label>
+        <input id="balance" type="number" placeholder="$">
+
+        <label for="withdrawAmount">Withdrawal amount</label>
+        <input id="withdrawAmount" type="number" placeholder="$">
+
+        <button type="button" onclick="validateWithdrawal()">Validate</button>
+
+        <p id="result"></p>
+    </form>
+
+    <script src="js/index.js"></script>
+
+</body>
+</html>
